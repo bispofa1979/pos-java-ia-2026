@@ -1,4 +1,4 @@
-aula03_var_operadorest Categoria = 2;
+    int Categoria = 2;
     int id = 1;
     String nome = "Sanduiche de Presunto do Chaves";
     String descricao = "Um delicioso sanduiche de presunto, feito com pão fresco e ingredientes de qualidade.";
