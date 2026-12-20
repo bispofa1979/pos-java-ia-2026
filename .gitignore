@@ -1,8 +1,13 @@
 ### IntelliJ IDEA ###
+/.idea/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+*.iml
 .kotlin
+
+### Java ###
+*.class
 
 ### Eclipse ###
 .apt_generated
