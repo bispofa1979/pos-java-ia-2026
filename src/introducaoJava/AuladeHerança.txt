@@ -1,0 +1,22 @@
+Conceito de Herança em Java
+
+Classe filha herda da classe pai, ou seja, a classe filha possui todos os atributos e métodos da classe pai. A classe filha pode adicionar novos atributos e métodos, ou sobrescrever os métodos da classe pai.
+
+precisa construtor da classe filha chamar o construtor da classe pai, utilizando a palavra-chave super.
+
+No metodo desconto colocamos a anotação @Override, indicando que estamos sobrescrevendo o método da classe pai.
+
+Aplicamos o conceito de polimorfismo, permitindo que possamos tratar objetos do tipo Bebida como objetos do tipo ItemCardapio. Isso nos permite criar métodos que aceitam parâmetros do tipo ItemCardapio, para o calculo de imposto, por exemplo, e passar objetos do tipo Bebida como argumento.
+
+
+----
+
+modificadores de acesso: public, private, protected e default (sem modificador).
+
+public: o atributo ou método pode ser acessado de qualquer lugar, dentro e fora do pacote.
+private: o atributo ou método só pode ser acessado dentro da própria classe.
+protected: o atributo ou método pode ser acessado dentro da própria classe, dentro do pacote e
+    pelas classes filhas.
+default: o atributo ou método pode ser acessado dentro do pacote, mas não fora dele.
+
+----
